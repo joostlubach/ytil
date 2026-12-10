@@ -48,6 +48,10 @@ export function omitUndefined(input: object) {
   return omitBy(input, value => value === undefined) as any
 }
 
+export function omitNullAndUndefined(input: object) {
+  return omitBy(input, value => value == null) as any
+}
+
 // ------
 // misc
 
